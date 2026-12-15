@@ -2,7 +2,7 @@ package com.local.cam365tv
 import java.net.Soket
 import android.webkit.WebView
 
-}
+
 
             waitForHttpServer()
         }.start()
