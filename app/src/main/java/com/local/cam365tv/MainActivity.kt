@@ -5,7 +5,7 @@ class MainActivity{
 
 
             waitForHttpServer()
-        }.start()
+        .start()
     }
 
     private fun waitForHttpServer() {
