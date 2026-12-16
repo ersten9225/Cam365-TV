@@ -4,8 +4,8 @@ import android.webkit.WebView
 class MainActivity{
 
 
-            waitForHttpServer()
-        .start()
+    init{        waitForHttpServer()
+        .start() }
     }
 
     private fun waitForHttpServer() {
